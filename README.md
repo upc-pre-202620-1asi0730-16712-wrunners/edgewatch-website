@@ -4,7 +4,7 @@ Product landing page of **EdgeWatch**, the traceability and diagnostics platform
 
 - Live site: https://upc-pre-202620-1asi0730-16712-wrunners.github.io/edgewatch-website/
 - Web application: https://edgewatch-webapp-gmbcexdpe0e8a2gv.eastus-01.azurewebsites.net
-- About the Product: https://youtu.be/Axl4rCu7W7E · About the Team: https://youtu.be/4XBkfPlF6Lo
+- About the Product: https://youtu.be/1fi9g1XMNAI · About the Team: https://youtu.be/4XBkfPlF6Lo
 
 ## Sections
 
